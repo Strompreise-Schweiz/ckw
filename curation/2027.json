@@ -1,0 +1,24 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/curation/v1.schema.json",
+  "year": 2027,
+  "overrides": [
+    {
+      "match": {
+        "tariffName": "CKW Netz Home dynamic"
+      },
+      "set": {
+        "prices.dynamic.url": "https://e-ckw-public-data.de-c1.eu1.cloudhub.io/api/v1/netzinformationen/energie/dynamische-preise?tariff_name=home_dynamic"
+      },
+      "reason": "The yearly file gives the same url for Home and Business. The API returns different prices for tariff_name home_dynamic and business_dynamic (checked on 2026-12-07)."
+    },
+    {
+      "match": {
+        "tariffName": "CKW Netz Business dynamic"
+      },
+      "set": {
+        "prices.dynamic.url": "https://e-ckw-public-data.de-c1.eu1.cloudhub.io/api/v1/netzinformationen/energie/dynamische-preise?tariff_name=business_dynamic"
+      },
+      "reason": "The yearly file gives the same url for Home and Business. The API returns different prices for tariff_name home_dynamic and business_dynamic (checked on 2026-12-07)."
+    }
+  ]
+}

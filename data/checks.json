@@ -1,0 +1,174 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "CKW AG",
+  "slug": "ckw",
+  "summary": {
+    "errors": 0,
+    "warnings": 1,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2027",
+        "url": "https://ckw.ch/_Resources/Persistent/f/6/8/6/f6863aaf7a20858abcae09a797260bbbfcefc268/20260817_tariffs.json",
+        "sha256": "22a1bc0e47cfb890b2bf61b270ba3a1b3bf8f34261f371e07c1cdb781ff3e463",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 180,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityEnergy/*",
+                "message": "must have required property 'weekdays'",
+                "count": 71
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+                "message": "must be >= 10000",
+                "count": 71
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'customerVoltageLevel'",
+                "count": 13
+              },
+              {
+                "path": "tariffs/*/prices/energy/*",
+                "message": "must have required property 'weekdays'",
+                "count": 11
+              },
+              {
+                "path": "tariffs/*/prices/power/*",
+                "message": "must have required property 'weekdays'",
+                "count": 6
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower/*",
+                "message": "must have required property 'weekdays'",
+                "count": 6
+              },
+              {
+                "path": "tariffs/*/prices/dynamic/url",
+                "message": "must match format \"uri\"",
+                "count": 2
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": false,
+            "errors": 2,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/dynamic/url",
+                "message": "must match format \"uri\"",
+                "count": 2
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "days": [
+      {
+        "id": "home-dynamic",
+        "url": "https://e-ckw-public-data.de-c1.eu1.cloudhub.io/api/v1/netzinformationen/energie/dynamische-preise?tariff_name=home_dynamic",
+        "enabled": true,
+        "days": 5,
+        "first": "2026-12-04",
+        "last": "2026-12-08"
+      },
+      {
+        "id": "business-dynamic",
+        "url": "https://e-ckw-public-data.de-c1.eu1.cloudhub.io/api/v1/netzinformationen/energie/dynamische-preise?tariff_name=business_dynamic",
+        "enabled": true,
+        "days": 5,
+        "first": "2026-12-04",
+        "last": "2026-12-08"
+      }
+    ]
+  },
+  "tariffs": [
+    {
+      "year": 2027,
+      "published": true,
+      "online": true,
+      "repairs": [
+        {
+          "code": "dynamic_url_scheme_added",
+          "detail": "added the missing https:// to prices.dynamic.url",
+          "count": 2
+        }
+      ],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 84,
+          "summary": [
+            {
+              "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+              "message": "must be >= 10000",
+              "count": 71
+            },
+            {
+              "path": "tariffs/*",
+              "message": "must have required property 'customerVoltageLevel'",
+              "count": 13
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    }
+  ],
+  "days": [
+    {
+      "id": "home-dynamic",
+      "tariffs": [
+        "2027/grid-ckw-netz-home-dynamic-ne7"
+      ],
+      "days": 5,
+      "incomplete": [],
+      "withoutTariff": [
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08"
+      ]
+    },
+    {
+      "id": "business-dynamic",
+      "tariffs": [
+        "2027/grid-ckw-netz-business-dynamic-ne7"
+      ],
+      "days": 5,
+      "incomplete": [],
+      "withoutTariff": [
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08"
+      ]
+    }
+  ],
+  "products": []
+}

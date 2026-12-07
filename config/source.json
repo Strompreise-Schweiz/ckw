@@ -1,0 +1,29 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/source-config/v1.schema.json",
+  "slug": "ckw",
+  "name": "CKW AG",
+  "country": "CH",
+  "website": "https://www.ckw.ch",
+  "vse_id": "CH10036012345",
+  "elcom_id": 37,
+  "tariffs": [
+    {
+      "name": "tariffs-2027",
+      "url": "https://ckw.ch/_Resources/Persistent/f/6/8/6/f6863aaf7a20858abcae09a797260bbbfcefc268/20260817_tariffs.json"
+    }
+  ],
+  "prices": [
+    {
+      "id": "home-dynamic",
+      "name": "CKW Netz Home dynamic",
+      "url": "https://e-ckw-public-data.de-c1.eu1.cloudhub.io/api/v1/netzinformationen/energie/dynamische-preise?tariff_name=home_dynamic",
+      "note": "The yearly file gives the url without tariff_name. curation/2027.json adds it, because home and business have different prices."
+    },
+    {
+      "id": "business-dynamic",
+      "name": "CKW Netz Business dynamic",
+      "url": "https://e-ckw-public-data.de-c1.eu1.cloudhub.io/api/v1/netzinformationen/energie/dynamische-preise?tariff_name=business_dynamic",
+      "note": "See home-dynamic."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "$comment": "Stable entry point for this utility. Every path under data/ is also served under site. Start with products: the default product is what a household pays without choosing anything.",
+  "organization": "CKW AG",
+  "slug": "ckw",
+  "vse_id": "CH10036012345",
+  "elcom_id": 37,
+  "website": "https://www.ckw.ch",
+  "license": null,
+  "repository": "https://github.com/Strompreise-Schweiz/ckw",
+  "site": "https://data.strompreise-schweiz.ch/ckw/",
+  "checks": "https://data.strompreise-schweiz.ch/ckw/checks.json",
+  "products": [],
+  "tariffs": {
+    "current": null,
+    "years": {
+      "2027": "https://data.strompreise-schweiz.ch/ckw/tariffs/2027.json"
+    },
+    "days": []
+  }
+}
