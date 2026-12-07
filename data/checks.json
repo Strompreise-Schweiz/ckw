@@ -98,7 +98,13 @@
       "year": 2027,
       "published": true,
       "online": true,
-      "repairs": [],
+      "repairs": [
+        {
+          "code": "dynamic_url_scheme_added",
+          "detail": "added the missing https:// to prices.dynamic.url",
+          "count": 2
+        }
+      ],
       "issues": [
         {
           "severity": "warning",

@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "8.0.0",
+      "version": "8.1.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -19,7 +19,13 @@
         "sha256": "22a1bc0e47cfb890b2bf61b270ba3a1b3bf8f34261f371e07c1cdb781ff3e463"
       }
     ],
-    "repairs": [],
+    "repairs": [
+      {
+        "code": "dynamic_url_scheme_added",
+        "detail": "added the missing https:// to prices.dynamic.url",
+        "count": 2
+      }
+    ],
     "corrections": [
       {
         "action": "override",
