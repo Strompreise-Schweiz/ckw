@@ -290,6 +290,19 @@
         }
       ],
       "excluded": [],
+      "basicSupply": {
+        "metering": {
+          "tariff": "metering-ckw-direkt-messung",
+          "from": "project"
+        },
+        "regionalFees": {
+          "tariffs": [
+            "regional-fees-konzessionsabgabe-gemeinden-allgemein",
+            "regional-fees-klimarappen-stadt-luzern"
+          ],
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -348,6 +361,5 @@
         "2026-12-08"
       ]
     }
-  ],
-  "products": []
+  ]
 }
