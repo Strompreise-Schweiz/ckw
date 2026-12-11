@@ -83,13 +83,13 @@
         "id": "home-dynamic",
         "url": "https://e-ckw-public-data.de-c1.eu1.cloudhub.io/api/v1/netzinformationen/energie/dynamische-preise?tariff_name=home_dynamic",
         "enabled": true,
-        "days": 7,
+        "days": 8,
         "first": "2026-12-04",
-        "last": "2026-12-10",
+        "last": "2026-12-11",
         "smartgridready": {
           "v1": {
             "valid": 0,
-            "invalid": 7,
+            "invalid": 8,
             "latest": {
               "valid": false,
               "errors": 576,
@@ -129,7 +129,7 @@
           },
           "v2": {
             "valid": 0,
-            "invalid": 7,
+            "invalid": 8,
             "latest": {
               "valid": false,
               "errors": 576,
@@ -173,13 +173,13 @@
         "id": "business-dynamic",
         "url": "https://e-ckw-public-data.de-c1.eu1.cloudhub.io/api/v1/netzinformationen/energie/dynamische-preise?tariff_name=business_dynamic",
         "enabled": true,
-        "days": 7,
+        "days": 8,
         "first": "2026-12-04",
-        "last": "2026-12-10",
+        "last": "2026-12-11",
         "smartgridready": {
           "v1": {
             "valid": 0,
-            "invalid": 7,
+            "invalid": 8,
             "latest": {
               "valid": false,
               "errors": 576,
@@ -219,7 +219,7 @@
           },
           "v2": {
             "valid": 0,
-            "invalid": 7,
+            "invalid": 8,
             "latest": {
               "valid": false,
               "errors": 576,
@@ -326,7 +326,7 @@
       "tariffs": [
         "2027/grid-ckw-netz-home-dynamic-ne7"
       ],
-      "days": 7,
+      "days": 8,
       "incomplete": [],
       "notes": [],
       "withoutTariff": [
@@ -336,7 +336,8 @@
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ]
     },
     {
@@ -344,7 +345,7 @@
       "tariffs": [
         "2027/grid-ckw-netz-business-dynamic-ne7"
       ],
-      "days": 7,
+      "days": 8,
       "incomplete": [],
       "notes": [],
       "withoutTariff": [
@@ -354,7 +355,8 @@
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ]
     }
   ]
