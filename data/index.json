@@ -15,5 +15,43 @@
       "2027": "https://data.strompreise-schweiz.ch/ckw/tariffs/2027.json"
     },
     "days": []
-  }
+  },
+  "publications": [
+    {
+      "source": "home-dynamic",
+      "name": "CKW Netz Home dynamic",
+      "tariffs": [
+        "grid-ckw-netz-home-dynamic-ne7"
+      ],
+      "days": 1,
+      "window_days": 30,
+      "usual_lead_minutes": 760,
+      "latest_lead_minutes": 760,
+      "last": {
+        "date": "2026-12-12",
+        "published_at": "2026-12-11T10:19:44.483947Z",
+        "basis": "utility",
+        "lead_minutes": 760
+      },
+      "log": "https://data.strompreise-schweiz.ch/ckw/sources/days/home-dynamic/publications.json"
+    },
+    {
+      "source": "business-dynamic",
+      "name": "CKW Netz Business dynamic",
+      "tariffs": [
+        "grid-ckw-netz-business-dynamic-ne7"
+      ],
+      "days": 1,
+      "window_days": 30,
+      "usual_lead_minutes": 760,
+      "latest_lead_minutes": 760,
+      "last": {
+        "date": "2026-12-12",
+        "published_at": "2026-12-11T10:19:44.483947Z",
+        "basis": "utility",
+        "lead_minutes": 760
+      },
+      "log": "https://data.strompreise-schweiz.ch/ckw/sources/days/business-dynamic/publications.json"
+    }
+  ]
 }
