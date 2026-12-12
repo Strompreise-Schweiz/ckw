@@ -92,37 +92,37 @@
             "invalid": 10,
             "latest": {
               "valid": false,
-              "errors": 582,
+              "errors": 576,
               "summary": [
                 {
                   "path": "prices/*/end_timestamp",
                   "message": "must match format \"date-time\"",
-                  "count": 97
+                  "count": 96
                 },
                 {
                   "path": "prices/*/end_timestamp",
                   "message": "must match format \"empty\"",
-                  "count": 97
+                  "count": 96
                 },
                 {
                   "path": "prices/*/end_timestamp",
                   "message": "must match a schema in anyOf",
-                  "count": 97
+                  "count": 96
                 },
                 {
                   "path": "prices/*/start_timestamp",
                   "message": "must match format \"date-time\"",
-                  "count": 97
+                  "count": 96
                 },
                 {
                   "path": "prices/*/start_timestamp",
                   "message": "must match format \"empty\"",
-                  "count": 97
+                  "count": 96
                 },
                 {
                   "path": "prices/*/start_timestamp",
                   "message": "must match a schema in anyOf",
-                  "count": 97
+                  "count": 96
                 }
               ]
             }
@@ -132,36 +132,31 @@
             "invalid": 10,
             "latest": {
               "valid": false,
-              "errors": 581,
+              "errors": 480,
               "summary": [
                 {
                   "path": "prices/*/electricity",
                   "message": "must be object",
-                  "count": 97
+                  "count": 96
                 },
                 {
                   "path": "prices/*/end_timestamp",
                   "message": "must match format \"date-time\"",
-                  "count": 97
+                  "count": 96
                 },
                 {
                   "path": "prices/*/grid",
                   "message": "must be object",
-                  "count": 97
+                  "count": 96
                 },
                 {
                   "path": "prices/*/integrated",
                   "message": "must be object",
-                  "count": 97
+                  "count": 96
                 },
                 {
                   "path": "prices/*/start_timestamp",
                   "message": "must match format \"date-time\"",
-                  "count": 97
-                },
-                {
-                  "path": "prices/*/feed_in",
-                  "message": "must be object",
                   "count": 96
                 }
               ]
@@ -173,13 +168,13 @@
         "id": "business-dynamic",
         "url": "https://e-ckw-public-data.de-c1.eu1.cloudhub.io/api/v1/netzinformationen/energie/dynamische-preise?tariff_name=business_dynamic",
         "enabled": true,
-        "days": 9,
+        "days": 10,
         "first": "2026-12-04",
-        "last": "2026-12-12",
+        "last": "2026-12-13",
         "smartgridready": {
           "v1": {
             "valid": 0,
-            "invalid": 9,
+            "invalid": 10,
             "latest": {
               "valid": false,
               "errors": 576,
@@ -219,10 +214,10 @@
           },
           "v2": {
             "valid": 0,
-            "invalid": 9,
+            "invalid": 10,
             "latest": {
               "valid": false,
-              "errors": 576,
+              "errors": 480,
               "summary": [
                 {
                   "path": "prices/*/electricity",
@@ -232,11 +227,6 @@
                 {
                   "path": "prices/*/end_timestamp",
                   "message": "must match format \"date-time\"",
-                  "count": 96
-                },
-                {
-                  "path": "prices/*/feed_in",
-                  "message": "must be object",
                   "count": 96
                 },
                 {
@@ -347,7 +337,7 @@
       "tariffs": [
         "2027/grid-ckw-netz-business-dynamic-ne7"
       ],
-      "days": 9,
+      "days": 10,
       "incomplete": [],
       "notes": [],
       "withoutTariff": [
@@ -359,7 +349,8 @@
         "2026-12-09",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-13"
       ]
     }
   ]
