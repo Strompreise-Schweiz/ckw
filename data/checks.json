@@ -92,37 +92,37 @@
             "invalid": 12,
             "latest": {
               "valid": false,
-              "errors": 582,
+              "errors": 576,
               "summary": [
                 {
                   "path": "prices/*/end_timestamp",
                   "message": "must match format \"date-time\"",
-                  "count": 97
+                  "count": 96
                 },
                 {
                   "path": "prices/*/end_timestamp",
                   "message": "must match format \"empty\"",
-                  "count": 97
+                  "count": 96
                 },
                 {
                   "path": "prices/*/end_timestamp",
                   "message": "must match a schema in anyOf",
-                  "count": 97
+                  "count": 96
                 },
                 {
                   "path": "prices/*/start_timestamp",
                   "message": "must match format \"date-time\"",
-                  "count": 97
+                  "count": 96
                 },
                 {
                   "path": "prices/*/start_timestamp",
                   "message": "must match format \"empty\"",
-                  "count": 97
+                  "count": 96
                 },
                 {
                   "path": "prices/*/start_timestamp",
                   "message": "must match a schema in anyOf",
-                  "count": 97
+                  "count": 96
                 }
               ]
             }
@@ -132,36 +132,31 @@
             "invalid": 12,
             "latest": {
               "valid": false,
-              "errors": 581,
+              "errors": 480,
               "summary": [
                 {
                   "path": "prices/*/electricity",
                   "message": "must be object",
-                  "count": 97
+                  "count": 96
                 },
                 {
                   "path": "prices/*/end_timestamp",
                   "message": "must match format \"date-time\"",
-                  "count": 97
+                  "count": 96
                 },
                 {
                   "path": "prices/*/grid",
                   "message": "must be object",
-                  "count": 97
+                  "count": 96
                 },
                 {
                   "path": "prices/*/integrated",
                   "message": "must be object",
-                  "count": 97
+                  "count": 96
                 },
                 {
                   "path": "prices/*/start_timestamp",
                   "message": "must match format \"date-time\"",
-                  "count": 97
-                },
-                {
-                  "path": "prices/*/feed_in",
-                  "message": "must be object",
                   "count": 96
                 }
               ]
@@ -182,37 +177,37 @@
             "invalid": 12,
             "latest": {
               "valid": false,
-              "errors": 582,
+              "errors": 576,
               "summary": [
                 {
                   "path": "prices/*/end_timestamp",
                   "message": "must match format \"date-time\"",
-                  "count": 97
+                  "count": 96
                 },
                 {
                   "path": "prices/*/end_timestamp",
                   "message": "must match format \"empty\"",
-                  "count": 97
+                  "count": 96
                 },
                 {
                   "path": "prices/*/end_timestamp",
                   "message": "must match a schema in anyOf",
-                  "count": 97
+                  "count": 96
                 },
                 {
                   "path": "prices/*/start_timestamp",
                   "message": "must match format \"date-time\"",
-                  "count": 97
+                  "count": 96
                 },
                 {
                   "path": "prices/*/start_timestamp",
                   "message": "must match format \"empty\"",
-                  "count": 97
+                  "count": 96
                 },
                 {
                   "path": "prices/*/start_timestamp",
                   "message": "must match a schema in anyOf",
-                  "count": 97
+                  "count": 96
                 }
               ]
             }
@@ -222,36 +217,31 @@
             "invalid": 12,
             "latest": {
               "valid": false,
-              "errors": 581,
+              "errors": 480,
               "summary": [
                 {
                   "path": "prices/*/electricity",
                   "message": "must be object",
-                  "count": 97
+                  "count": 96
                 },
                 {
                   "path": "prices/*/end_timestamp",
                   "message": "must match format \"date-time\"",
-                  "count": 97
+                  "count": 96
                 },
                 {
                   "path": "prices/*/grid",
                   "message": "must be object",
-                  "count": 97
+                  "count": 96
                 },
                 {
                   "path": "prices/*/integrated",
                   "message": "must be object",
-                  "count": 97
+                  "count": 96
                 },
                 {
                   "path": "prices/*/start_timestamp",
                   "message": "must match format \"date-time\"",
-                  "count": 97
-                },
-                {
-                  "path": "prices/*/feed_in",
-                  "message": "must be object",
                   "count": 96
                 }
               ]
