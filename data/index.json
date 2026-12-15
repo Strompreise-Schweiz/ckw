@@ -23,15 +23,15 @@
       "tariffs": [
         "grid-ckw-netz-home-dynamic-ne7"
       ],
-      "days": 4,
+      "days": 5,
       "window_days": 30,
-      "usual_lead_minutes": 761,
-      "latest_lead_minutes": 760,
+      "usual_lead_minutes": 760,
+      "latest_lead_minutes": 759,
       "last": {
-        "date": "2026-12-15",
-        "published_at": "2026-12-14T10:19:45.028693Z",
+        "date": "2026-12-16",
+        "published_at": "2026-12-15T10:20:47.274366Z",
         "basis": "utility",
-        "lead_minutes": 760
+        "lead_minutes": 759
       },
       "log": "https://data.strompreise-schweiz.ch/ckw/sources/days/home-dynamic/publications.json"
     },
@@ -41,15 +41,15 @@
       "tariffs": [
         "grid-ckw-netz-business-dynamic-ne7"
       ],
-      "days": 4,
+      "days": 5,
       "window_days": 30,
-      "usual_lead_minutes": 761,
-      "latest_lead_minutes": 760,
+      "usual_lead_minutes": 760,
+      "latest_lead_minutes": 759,
       "last": {
-        "date": "2026-12-15",
-        "published_at": "2026-12-14T10:19:45.028693Z",
+        "date": "2026-12-16",
+        "published_at": "2026-12-15T10:20:47.274366Z",
         "basis": "utility",
-        "lead_minutes": 760
+        "lead_minutes": 759
       },
       "log": "https://data.strompreise-schweiz.ch/ckw/sources/days/business-dynamic/publications.json"
     }
