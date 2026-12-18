@@ -83,13 +83,13 @@
         "id": "home-dynamic",
         "url": "https://e-ckw-public-data.de-c1.eu1.cloudhub.io/api/v1/netzinformationen/energie/dynamische-preise?tariff_name=home_dynamic",
         "enabled": true,
-        "days": 15,
+        "days": 16,
         "first": "2026-12-04",
-        "last": "2026-12-18",
+        "last": "2026-12-19",
         "smartgridready": {
           "v1": {
             "valid": 0,
-            "invalid": 15,
+            "invalid": 16,
             "latest": {
               "valid": false,
               "errors": 576,
@@ -129,10 +129,10 @@
           },
           "v2": {
             "valid": 0,
-            "invalid": 15,
+            "invalid": 16,
             "latest": {
               "valid": false,
-              "errors": 576,
+              "errors": 480,
               "summary": [
                 {
                   "path": "prices/*/electricity",
@@ -142,11 +142,6 @@
                 {
                   "path": "prices/*/end_timestamp",
                   "message": "must match format \"date-time\"",
-                  "count": 96
-                },
-                {
-                  "path": "prices/*/feed_in",
-                  "message": "must be object",
                   "count": 96
                 },
                 {
@@ -173,13 +168,13 @@
         "id": "business-dynamic",
         "url": "https://e-ckw-public-data.de-c1.eu1.cloudhub.io/api/v1/netzinformationen/energie/dynamische-preise?tariff_name=business_dynamic",
         "enabled": true,
-        "days": 15,
+        "days": 16,
         "first": "2026-12-04",
-        "last": "2026-12-18",
+        "last": "2026-12-19",
         "smartgridready": {
           "v1": {
             "valid": 0,
-            "invalid": 15,
+            "invalid": 16,
             "latest": {
               "valid": false,
               "errors": 576,
@@ -219,10 +214,10 @@
           },
           "v2": {
             "valid": 0,
-            "invalid": 15,
+            "invalid": 16,
             "latest": {
               "valid": false,
-              "errors": 576,
+              "errors": 480,
               "summary": [
                 {
                   "path": "prices/*/electricity",
@@ -232,11 +227,6 @@
                 {
                   "path": "prices/*/end_timestamp",
                   "message": "must match format \"date-time\"",
-                  "count": 96
-                },
-                {
-                  "path": "prices/*/feed_in",
-                  "message": "must be object",
                   "count": 96
                 },
                 {
@@ -326,7 +316,7 @@
       "tariffs": [
         "2027/grid-ckw-netz-home-dynamic-ne7"
       ],
-      "days": 15,
+      "days": 16,
       "incomplete": [],
       "notes": [],
       "withoutTariff": [
@@ -344,7 +334,8 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ]
     },
     {
@@ -352,7 +343,7 @@
       "tariffs": [
         "2027/grid-ckw-netz-business-dynamic-ne7"
       ],
-      "days": 15,
+      "days": 16,
       "incomplete": [],
       "notes": [],
       "withoutTariff": [
@@ -370,7 +361,8 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ]
     }
   ]
