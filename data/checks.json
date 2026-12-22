@@ -132,7 +132,7 @@
             "invalid": 20,
             "latest": {
               "valid": false,
-              "errors": 480,
+              "errors": 576,
               "summary": [
                 {
                   "path": "prices/*/electricity",
@@ -142,6 +142,11 @@
                 {
                   "path": "prices/*/end_timestamp",
                   "message": "must match format \"date-time\"",
+                  "count": 96
+                },
+                {
+                  "path": "prices/*/feed_in",
+                  "message": "must be object",
                   "count": 96
                 },
                 {
@@ -217,7 +222,7 @@
             "invalid": 20,
             "latest": {
               "valid": false,
-              "errors": 480,
+              "errors": 576,
               "summary": [
                 {
                   "path": "prices/*/electricity",
@@ -227,6 +232,11 @@
                 {
                   "path": "prices/*/end_timestamp",
                   "message": "must match format \"date-time\"",
+                  "count": 96
+                },
+                {
+                  "path": "prices/*/feed_in",
+                  "message": "must be object",
                   "count": 96
                 },
                 {
