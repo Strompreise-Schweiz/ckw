@@ -23,13 +23,13 @@
       "tariffs": [
         "grid-ckw-netz-home-dynamic-ne7"
       ],
-      "days": 17,
+      "days": 18,
       "window_days": 30,
       "usual_lead_minutes": 761,
       "latest_lead_minutes": 759,
       "last": {
-        "date": "2026-12-28",
-        "published_at": "2026-12-27T10:19:10.380908Z",
+        "date": "2026-12-29",
+        "published_at": "2026-12-28T10:18:38.256107Z",
         "basis": "utility",
         "lead_minutes": 761
       },
@@ -41,13 +41,13 @@
       "tariffs": [
         "grid-ckw-netz-business-dynamic-ne7"
       ],
-      "days": 17,
+      "days": 18,
       "window_days": 30,
       "usual_lead_minutes": 761,
       "latest_lead_minutes": 759,
       "last": {
-        "date": "2026-12-28",
-        "published_at": "2026-12-27T10:19:10.380908Z",
+        "date": "2026-12-29",
+        "published_at": "2026-12-28T10:18:38.256107Z",
         "basis": "utility",
         "lead_minutes": 761
       },
