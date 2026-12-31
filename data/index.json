@@ -10,7 +10,7 @@
   "site": "https://data.strompreise-schweiz.ch/ckw/",
   "checks": "https://data.strompreise-schweiz.ch/ckw/checks.json",
   "tariffs": {
-    "current": null,
+    "current": "https://data.strompreise-schweiz.ch/ckw/tariffs/current.json",
     "years": {
       "2027": "https://data.strompreise-schweiz.ch/ckw/tariffs/2027.json"
     },
